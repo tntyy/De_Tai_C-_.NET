@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|d:\\sqlquery_quanlyhocsinh\\tranngocty-cntt\\detai\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmendon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmendon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmquanlyhanghoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmquanlyhanghoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmhethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmhethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmquanlyhanghoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmquanlyhanghoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmhethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmhethong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\csql.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\csql.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmthongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmquanlynhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmsanphamtim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmsanphamtim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmsanphamtim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmsanphamtim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmtimkiemnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmtimkiemnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmtimkiemnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmtimkiemnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\detai\\frmendon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CAA8314-F392-459D-90B4-35C4EED5D836}|DETAI\\DETAI.csproj|solutionrelative:detai\\frmendon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmHeThong.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmHeThong.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmHeThong.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmHeThong.cs [Design]",
+              "RelativeToolTip": "DETAI\\frmHeThong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T21:05:35.047Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmQuanLyNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmQuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmQuanLyNhanVien.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmQuanLyNhanVien.cs [Design]",
+              "RelativeToolTip": "DETAI\\frmQuanLyNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T06:03:37.167Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmenDon.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmenDon.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmenDon.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmenDon.cs [Design]",
+              "RelativeToolTip": "DETAI\\frmenDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T08:48:19.54Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\Form1.cs",
+              "RelativeDocumentMoniker": "DETAI\\Form1.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\Form1.cs [Design]",
+              "RelativeToolTip": "DETAI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T13:43:02.171Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmThongKe.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmThongKe.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmThongKe.cs [Design]",
+              "RelativeToolTip": "DETAI\\frmThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T09:22:41.232Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmQuanLyHangHoa.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmQuanLyHangHoa.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmQuanLyHangHoa.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmQuanLyHangHoa.cs",
+              "RelativeToolTip": "DETAI\\frmQuanLyHangHoa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T05:43:11.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmQuanLyHangHoa.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmQuanLyHangHoa.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmQuanLyHangHoa.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmQuanLyHangHoa.cs [Design]",
+              "RelativeToolTip": "DETAI\\frmQuanLyHangHoa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T05:35:24.681Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmDangKy.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmDangKy.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmDangKy.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmDangKy.cs",
+              "RelativeToolTip": "DETAI\\frmDangKy.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAawBUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T21:48:13.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmHeThong.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmHeThong.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmHeThong.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmHeThong.cs",
+              "RelativeToolTip": "DETAI\\frmHeThong.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T21:12:51.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmDangKy.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmDangKy.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmDangKy.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmDangKy.cs [Design]",
+              "RelativeToolTip": "DETAI\\frmDangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T21:44:44.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\Form1.cs",
+              "RelativeDocumentMoniker": "DETAI\\Form1.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\Form1.cs",
+              "RelativeToolTip": "DETAI\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T14:03:42.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CSQL.dbml",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\CSQL.dbml",
+              "RelativeDocumentMoniker": "DETAI\\CSQL.dbml",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\CSQL.dbml",
+              "RelativeToolTip": "DETAI\\CSQL.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-03-18T08:24:48.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmThongKe.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmThongKe.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmThongKe.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmThongKe.cs",
+              "RelativeToolTip": "DETAI\\frmThongKe.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T09:26:17.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmQuanLyNhanVien.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmQuanLyNhanVien.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmQuanLyNhanVien.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmQuanLyNhanVien.cs",
+              "RelativeToolTip": "DETAI\\frmQuanLyNhanVien.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T06:14:34.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmSanPhamTim.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmSanPhamTim.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmSanPhamTim.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmSanPhamTim.cs",
+              "RelativeToolTip": "DETAI\\frmSanPhamTim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T05:21:41.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmSanPhamTim.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmSanPhamTim.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmSanPhamTim.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmSanPhamTim.cs [Design]",
+              "RelativeToolTip": "DETAI\\frmSanPhamTim.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T05:17:14.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmTimKiemNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmTimKiemNhanVien.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmTimKiemNhanVien.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmTimKiemNhanVien.cs [Design]",
+              "RelativeToolTip": "DETAI\\frmTimKiemNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T05:07:26.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmTimKiemNhanVien.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmTimKiemNhanVien.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmTimKiemNhanVien.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmTimKiemNhanVien.cs",
+              "RelativeToolTip": "DETAI\\frmTimKiemNhanVien.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T05:12:48.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmenDon.cs",
+              "DocumentMoniker": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmenDon.cs",
+              "RelativeDocumentMoniker": "DETAI\\frmenDon.cs",
+              "ToolTip": "D:\\SQLQuery_QuanLyHocSinh\\TranNgocTy-CNTT\\DETAI\\frmenDon.cs",
+              "RelativeToolTip": "DETAI\\frmenDon.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-17T09:01:40.19Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

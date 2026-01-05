@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="CSDL">
+  <DataContextMoniker Name="/CSDLDataContext" />
+  <nestedChildShapes>
+    <classShape Id="eaaa1f43-f7f4-47b9-b266-b01ee4fcbcb3" absoluteBounds="0.75, 2.5, 2, 1.1939925130208335">
+      <DataClassMoniker Name="/CSDLDataContext/ChucVu" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a45079b5-c7b8-473e-8448-f2b87d17127b" absoluteBounds="0.765, 2.96, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5359bbc6-7cdd-40ff-b631-af63d8fadebd" absoluteBounds="5.125, 3.25, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/CSDLDataContext/HangHoaMy" />
+      <nestedChildShapes>
+        <elementListCompartment Id="709152bf-be02-4ed9-9918-71d11ba6b7eb" absoluteBounds="5.14, 3.71, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bf521f46-16ad-48de-9b4f-904ee79d5866" absoluteBounds="3, 2, 2, 2.1554996744791661">
+      <DataClassMoniker Name="/CSDLDataContext/NhanVien" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a69b2970-459d-4a7a-9e2e-571396a8e017" absoluteBounds="3.015, 2.46, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bbc70a28-98dd-49c0-ab4e-89c02fb7dc98" absoluteBounds="5.25, 0.75, 2, 1.3862939453125">
+      <DataClassMoniker Name="/CSDLDataContext/TaiKhoan" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8db2861c-b391-46b2-a744-9f62b70c7735" absoluteBounds="5.265, 1.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5 : 3.70274983723958); (5.125 : 3.70274983723958)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/CSDLDataContext/NhanVien/NhanVien_HangHoaMy" />
+      <nodes>
+        <classShapeMoniker Id="bf521f46-16ad-48de-9b4f-904ee79d5866" />
+        <classShapeMoniker Id="5359bbc6-7cdd-40ff-b631-af63d8fadebd" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 3.09699625651042); (3 : 3.09699625651042)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/CSDLDataContext/ChucVu/ChucVu_NhanVien" />
+      <nodes>
+        <classShapeMoniker Id="eaaa1f43-f7f4-47b9-b266-b01ee4fcbcb3" />
+        <classShapeMoniker Id="bf521f46-16ad-48de-9b4f-904ee79d5866" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4 : 2); (4 : 1.3749995); (5.25 : 1.3749995)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/CSDLDataContext/NhanVien/NhanVien_TaiKhoan" />
+      <nodes>
+        <classShapeMoniker Id="bf521f46-16ad-48de-9b4f-904ee79d5866" />
+        <classShapeMoniker Id="bbc70a28-98dd-49c0-ab4e-89c02fb7dc98" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
